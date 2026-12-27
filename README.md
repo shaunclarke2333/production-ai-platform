@@ -1,5 +1,7 @@
 # production-ai-platform
 
+## This is on pause while I build out model serving and agent runtime platforms at work. Will pick back up shortly.
+
 End-to-end AI agent and RAG platform on AWS: Terraform, EKS, ArgoCD, FastAPI, Anthropic API, with observability and evals.
 
 ## Architecture
