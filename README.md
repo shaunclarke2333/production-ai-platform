@@ -1,8 +1,10 @@
 # production-ai-platform
 
-## This is on pause while I build out model serving and agent runtime platforms at work. Will pick back up shortly.
+End to end AI agent and retrieval platform on AWS, built to production standards: Terraform, EKS, ArgoCD GitOps, FastAPI, the Anthropic API, and full observability. This is my reference build for the platform patterns I run on on-prem Kubernetes at work, rebuilt in the open on managed cloud so the design decisions are visible.
 
-End-to-end AI agent and RAG platform on AWS: Terraform, EKS, ArgoCD, FastAPI, Anthropic API, with observability and evals.
+The infrastructure and delivery path are complete: remote state with native locking, an OIDC trust path for CI, VPC and networking, a hand-rolled EKS cluster, ArgoCD, and a kube-prometheus-stack monitoring stack, all driven from a GitHub Actions pipeline that goes code to ECR to git to the cluster. The application layer, an incident knowledge service with retrieval, is in active build.
+
+Status: infrastructure and GitOps delivery done, application layer in progress.
 
 ## Architecture
 
